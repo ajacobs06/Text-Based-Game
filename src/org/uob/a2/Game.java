@@ -47,13 +47,14 @@ public class Game {
             tokeniser.tokenise(tokeniser.sanitise(userInput));
             try {
                 userCommand = parser.parse(tokeniser.getTokens());
-                System.out.println(userCommand.execute(gameState));
+                if(userCommand == null) System.out.println("Unknown command. Type help for the list of commands.");
+                else System.out.println(userCommand.execute(gameState));
             }
             catch(CommandErrorException e){
                 System.out.println(e.getMessage());
             }
             catch(NullPointerException npe){
-                System.out.println("Invalid command");
+                System.out.println("You cannot do that here.");
             }
             tokeniser.clearTokens();
         }
