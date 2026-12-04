@@ -1,7 +1,7 @@
 player:arthur
 map:wr
 intro:You are in a new high tech facility specialising in finding criminals. It creates a simulation of the criminals life!in order to track where they've been and where they are going. You are a special agent instructed to use this new facility!to follow an illegal bot fighter/escaped convict.!Goodluck (p.s. try and find a bot on your journey you may need it).
-    room:wr,welcomeroom,The room is dark.You are informed by an overhead voice that portal travel is not permitted without a pendant.,false
+    room:wr,welcomeroom,The room is dark. You are informed by an overhead voice that portal travel is not permitted without a pendant.,false
         equipment:pe,pendant,A pendant with a key signet engraved into it,false,open,wr,wp,A great purple WELCOMEPORTAL opens at one end of the room drawing you in
         exit:wp,welcomeportal,A purple glowing WELCOMEPORTAL embedded in a doorway,cb,true
     room:cb,childsbedroom,A CHILDSBEDROOM is a greatly disconcerting view in this facility. Why was it here? A portal out is nowhere to be seen.,false
