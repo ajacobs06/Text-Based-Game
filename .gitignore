@@ -1,0 +1,11 @@
+# Compiled output (run.sh rebuilds it)
+out/
+
+# Jupyter autosaves (an old copy of game.txt was committed this way once)
+.ipynb_checkpoints/
+
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.iml
