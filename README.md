@@ -47,7 +47,7 @@ That compiles everything into `out/` and starts the game. The game file is read 
 .
 ├── data/game.txt            The game world (rooms, items, exits, ...)
 ├── run.sh                   Compile and run
-└── src/org/uob/a2/
+└── src/textadventure/
     ├── Game.java            Entry point and main game loop
     ├── parser/              Turns what you type into a Command
     │   ├── Tokeniser.java   Splits input into tokens (USE, GET, VAR, ...)
