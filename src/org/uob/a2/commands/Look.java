@@ -35,6 +35,7 @@ public class Look extends Command {
                     lookOutput += "\nVisible Equipment: " + gameState.getMap().getCurrentRoom().getVisibleEquipmentsDescriptions();
                     lookOutput += "\nVisible Items: " + gameState.getMap().getCurrentRoom().getVisibleItemsDescriptions();
                     break;
+                case "exit":
                 case "exits":
                     lookOutput += "The available exits are: ";
                     for (int i = 0; i < gameState.getMap().getCurrentRoom().getExits().size(); i++) {

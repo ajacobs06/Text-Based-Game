@@ -74,8 +74,8 @@ public class Player {
     }
     public Fighter getFighter(){
         Fighter found = null;
-        for(Fighter f: fighters){
-            found = f;
+        for(Item f: items){
+            if(f instanceof Fighter) found = (Fighter) f;
         }
         return found;
     }

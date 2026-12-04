@@ -23,7 +23,7 @@ public class Game {
     static Command userCommand;
     static Parser parser = new Parser();
 
-    static GameState gameState = GameStateFileParser.parse("C:\\Users\\artyb\\OneDrive\\University\\Computer Science\\OOP\\Assignment 2\\data\\game.txt");
+    static GameState gameState = GameStateFileParser.parse("data/game.txt");
     static Scanner input = new Scanner(System.in);
     static Tokeniser tokeniser = new Tokeniser();
 
@@ -50,7 +50,7 @@ public class Game {
                 System.out.println(userCommand.execute(gameState));
             }
             catch(CommandErrorException e){
-                System.out.println("Invalid command");
+                System.out.println(e.getMessage());
             }
             catch(NullPointerException npe){
                 System.out.println("Invalid command");

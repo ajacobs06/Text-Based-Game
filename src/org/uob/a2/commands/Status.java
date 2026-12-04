@@ -43,7 +43,7 @@ public class Status extends Command {
                         inventory.add(i.getName() + ",");
                     }
                 }
-                if (inventory.equals("")) {
+                if (inventory.isEmpty()) {
                     return "Inventory: There are no items in your inventory";
                 } else {
                     return "Inventory: " + inventory.toString();

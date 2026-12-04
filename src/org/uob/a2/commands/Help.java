@@ -64,12 +64,12 @@ public class Help extends Command {
             helpOutput = "Welcome to the game! Here are a list of commands and the ways to use them:\n" +
                     "- MOVE - Use 'move' followed by an exit to leave the room and move into the next.\n" +
                     "- LOOK - Use 'look' followed by one of the following things to explore the world: \n    room\n    exit\n" +
-                    "- features\n    item name\n    equipment name\n    feature name\n" +
+                    "    features\n    item name\n    equipment name\n    feature name\n" +
                     "- USE - Use 'use' in the following format to interact with equipments, features and items:\n    use <equipment name> on|with <feature|item>\n" +
                     "- DROP - Use 'drop' follwed by one of the following things to remove it from your player:\n    item name\n    equipment name\n" +
                     "- GET - Use 'get' followed by one of the following things to pick them up:\n    item name\n    equipment name\n" +
                     "- STATUS - Use 'status' followed by one of the following:\n    inventory\n    player\n    item name\n    equipment name\n    map\n    score\n" +
-                    "- COMBINE - Use 'combine' in the following format:\n    combine <item1> <item2>" +
+                    "- COMBINE - Use 'combine' in the following format:\n    combine <item1> <item2>\n" +
                     "- HELP - Use 'help' followed by a command to learn about the specific command.";
         }
         return helpOutput;

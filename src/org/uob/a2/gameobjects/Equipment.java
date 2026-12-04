@@ -51,10 +51,12 @@ public class Equipment extends GameObject implements Usable {
             case "fight":
                 if(gameState.getPlayer().getFighter() != null) {
                     System.out.println("You have the choice of fighter class. Tank/Assasin/Warrior.\nTank has a strong heavy attack but a weak light attack\nAssassin has a strong light attack but a weak heavy attack.\nWarrior is a balance of both.");
-                    String fighterClass = sc.nextLine();
+                    String fighterClass = sc.nextLine().trim().toLowerCase();
                     gameState.getPlayer().getFighter().setFighterClass(fighterClass);
                     fight = new Fight(gameState.getPlayer().getFighter(), gameState.getMap().getCurrentRoom().getFighter());
-                    return fight.initiateFight();
+                    String fightResult = fight.initiateFight();
+                    gameState.getMap().getCurrentRoom().getObjectById(getUseInformation().getResult()).setHidden(false);
+                    return fightResult;
                 }
                 else{
                     return "You do not have a bot to fight with";
