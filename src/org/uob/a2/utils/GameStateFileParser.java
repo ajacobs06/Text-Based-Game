@@ -103,6 +103,7 @@ public class GameStateFileParser {
                     case "fighter":
                         fighterArrayList.add(new Fighter(objectParts[0], objectParts[1], objectParts[2], parsingBooleans.get(0), 100, "warrior"));
                         roomArrayList.get(roomArrayList.size() - 1).addFighter(fighterArrayList.get(fighterArrayList.size() - 1));
+                        roomArrayList.get(roomArrayList.size() - 1).addItem(fighterArrayList.get(fighterArrayList.size() - 1));
                         break;
                     case "map":
                         map = new Map();

@@ -28,11 +28,13 @@ public class Drop extends Command {
         if(gameState.getPlayer().hasItem(item)){
             Item droppedItem = gameState.getPlayer().getItem(item);
             gameState.getPlayer().removeItem(droppedItem);
+            Score.removeScore(10);
             gameState.getMap().getCurrentRoom().addItem(droppedItem);
             return toString();
         } else if (gameState.getPlayer().hasEquipment(item)) {
             Equipment droppedItem = gameState.getPlayer().getEquipment(item);
             gameState.getPlayer().removeEquipment(droppedItem);
+            Score.removeScore(10);
             gameState.getMap().getCurrentRoom().addEquipment(droppedItem);
             return toString();
         }

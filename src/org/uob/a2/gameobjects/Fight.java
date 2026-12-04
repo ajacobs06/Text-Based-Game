@@ -33,6 +33,7 @@ public class Fight {
                 heavyAttackPlayer = new Attack(30,0.4,player,opponent);
                 lightAttackPlayer = new Attack(20, 0.9, player, opponent);
                 break;
+            default:
             case "warrior":
                 heavyAttackPlayer = new Attack(40, 0.4, player, opponent);
                 lightAttackPlayer = new Attack(20, 0.7, player, opponent);
@@ -46,6 +47,10 @@ public class Fight {
             }
             else if(attack.equals("light")){
                 System.out.println(lightAttackPlayer.doAttack());
+            }
+            else{
+                System.out.println("Type heavy or light.");
+                continue;
             }
             if(Math.random()>0.5){
                 System.out.println("Enemy uses heavy attack.");

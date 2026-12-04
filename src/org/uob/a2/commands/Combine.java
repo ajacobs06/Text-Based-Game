@@ -15,6 +15,7 @@ public class Combine extends Command {
     public String execute(GameState gameState) {
         Item1 = gameState.getPlayer().getItem(item1);
         Item2 = gameState.getPlayer().getItem(item2);
+        if(Item1 == null || Item2 == null) return "You need to be carrying both items.";
         if(Item1.isCombinable() && Item2.isCombinable()) {
             if(Item1.getTarget().equals(Item2.getId()) && Item2.getTarget().equals(Item1.getId()) && Item1.getResult().equals(Item2.getResult())) {
                 gameState.getMap().getCurrentRoom().getItem(Item1.getResult()).setHidden(false);

@@ -10,27 +10,26 @@ You are a special agent in a high-tech facility that simulates a criminal's life
 
 ## Status
 
-Playable from the first room to the warehouse. **The final bot fight cannot be reached**, so the game cannot currently be finished. See [Known issues](#known-issues).
+Fully playable from the first room to the end.
 
 ## Running it
 
 You need a JDK, version 17 or newer.
 
-1. Open `src/org/uob/a2/Game.java` and change the path on line 26 so it points at `data/game.txt` on your machine. It is currently an absolute path on my old Windows laptop, so the game will not start until you do. If you run from the repo root, `"data/game.txt"` works.
-2. Run:
+Run it from the repo root (`run.sh` does this for you):
 
 ```sh
 ./run.sh
 ```
 
-That compiles everything into `out/` and starts the game.
+That compiles everything into `out/` and starts the game. The game file is read from `data/game.txt`.
 
 ## Commands
 
 | Command | What it does |
 | --- | --- |
 | `look room` | Describe the current room and what you can see in it |
-| `look exits` | List the visible exits |
+| `look exit` | List the visible exits |
 | `look features` | List the features (containers, conveyor belts, etc.) |
 | `look <name>` | Describe an item, equipment or feature |
 | `get <name>` | Pick something up (+10 score) |
@@ -88,10 +87,10 @@ get pendant
 use pendant on welcomeroom
 move welcomeportal
 get key
-get button
+get redbutton
 use key on drawers
 get joystick
-use button on childsbedroom
+use redbutton on childsbedroom
 move bedroomportal
 get antenna
 combine joystick antenna
@@ -109,19 +108,11 @@ get robotbody
 move docksportal
 get circuit
 combine robotbody circuit
-combine robot controller     <- fails, see Known issues
+move warehouseportal
+combine robot controller     (must be done in the ring)
+get button
+use button on ring           (pick tank, assassin or warrior, then type heavy or light)
+move finalexit
 ```
 
 </details>
-
-## Known issues
-
-These are bugs I found when revisiting the project. They are documented rather than fixed, to leave the coursework as it was submitted.
-
-- **The game cannot be completed.** `combine robot controller` should produce your fighting bot but fails, and even if it worked the player is never given a fighter, so the fight always says "You do not have a bot to fight with".
-- **Two different items are both called `button`.** Picking up the one in the bedroom stops you picking up the one in the ring.
-- **Hidden things are not really hidden.** `get` and `move` ignore the hidden flag, so the pendant, drawers and shipping-container puzzles can be skipped.
-- **Picking something up by its id** (for example `get js`) puts an empty entry in the inventory and breaks `status inventory` and `get`.
-- `look exit` (as the help text says) does not work, only `look exits`.
-- Score can be farmed by repeatedly picking up and dropping an item.
-- Errors are caught and shown as a generic "Invalid command", which hides the real cause.

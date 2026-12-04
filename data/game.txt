@@ -8,7 +8,7 @@ intro:You are in a new high tech facility specialising in finding criminals. It 
         container:dr,drawers,A child's set of drawers by the bed,false
         item:js,joystick,A JOKSTICK can be used to control something,true,true,an,co
         equipment:k0,key,A rusting KEY labelled 'chest of drawers',false,open,dr,js,You use the key to open the drawers. One drawer contains a joystick
-        equipment:bu,button,A red BUTTON sits on the bedside table,false,open,cb,cbp,A great portal opens at the foot of the bed.
+        equipment:bu,redbutton,A red BUTTON sits on the bedside table,false,open,cb,cbp,A great portal opens at the foot of the bed.
         exit:cbp,bedroomportal,the BEDROOMPORTAL to leave and go to another room,cl,true
     room:cl,classroom,the CLASSROOM reminds you of your childhood school (dingy and rundown),false
         item:an,antenna,An ANTENNA - might be helpful combined with something to make a controller,false,true,js,co

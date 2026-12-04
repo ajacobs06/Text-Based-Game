@@ -27,6 +27,11 @@ public class Get extends Command {
 
     @Override
     public String execute(GameState gameState){
+        Item i = gameState.getMap().getCurrentRoom().getItem(item);
+        Equipment e = gameState.getMap().getCurrentRoom().getEquipment(item);
+        if(i != null && !i.getHidden()) item = i.getName();
+        else if(e != null && !e.getHidden()) item = e.getName();
+        else return "No " + item + " to get.";
         if(gameState.getMap().getCurrentRoom().hasItem(item)){
             if(!gameState.getPlayer().hasItem(item)) {
                 gameState.getPlayer().addItem(gameState.getMap().getCurrentRoom().getItemByName(item));

@@ -35,15 +35,15 @@ public class Status extends Command {
                 ArrayList<String> inventory = new ArrayList<String>();
                 if (items.size() > 0) {
                     for (Item i : items) {
-                        inventory.add(i.getName() + ",");
+                        inventory.add(i.getName());
                     }
                 }
                 if (equipment.size() > 0) {
                     for (Equipment i : equipment) {
-                        inventory.add(i.getName() + ",");
+                        inventory.add(i.getName());
                     }
                 }
-                if (inventory.equals("")) {
+                if (inventory.isEmpty()) {
                     return "Inventory: There are no items in your inventory";
                 } else {
                     return "Inventory: " + inventory.toString();

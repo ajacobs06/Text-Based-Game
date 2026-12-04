@@ -1,7 +1,7 @@
 package org.uob.a2.gameobjects;
 
 public class Score {
-    static int score;
+    static int score = 100;
 
     public Score(){
         score = 100;

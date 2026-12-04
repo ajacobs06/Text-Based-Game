@@ -27,9 +27,10 @@ public class Move extends Command {
     @Override
     public String execute(GameState gameState) {
         for (int i = 0; i < gameState.getMap().getCurrentRoom().getExits().size(); i++){
-            if (gameState.getMap().getCurrentRoom().getExits().get(i).getName().equalsIgnoreCase(direction)) {
+            if (gameState.getMap().getCurrentRoom().getExits().get(i).getName().equalsIgnoreCase(direction) && !gameState.getMap().getCurrentRoom().getExits().get(i).getHidden()) {
                 gameState.getMap().setCurrentRoom(gameState.getMap().getCurrentRoom().getExits().get(i).getNextRoom());
                 successfulExit = true;
+                break;
             }
         }
         if (!successfulExit){
