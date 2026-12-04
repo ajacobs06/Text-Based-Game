@@ -59,6 +59,7 @@ public class Equipment extends GameObject implements Usable {
                     return fightResult;
                 }
                 else{
+                    getUseInformation().setUsed(false); // nothing happened, so it can be used again
                     return "You do not have a bot to fight with";
                 }
             default:
