@@ -4,6 +4,6 @@
 # Always work from the repo root, wherever the script is called from.
 cd "$(dirname "$0")" || exit 1
 
-javac -d out src/org/uob/a2/*.java src/org/uob/a2/commands/*.java src/org/uob/a2/gameobjects/*.java src/org/uob/a2/parser/*.java src/org/uob/a2/utils/*.java
+javac -d out src/textadventure/*.java src/textadventure/commands/*.java src/textadventure/gameobjects/*.java src/textadventure/parser/*.java src/textadventure/utils/*.java
 
-java -cp out org.uob.a2.Game
+java -cp out textadventure.Game
