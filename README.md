@@ -115,4 +115,6 @@ use button on ring           (pick tank, assassin or warrior, then type heavy or
 move finalexit
 ```
 
+Left something behind? `move backportal` returns to the previous room.
+
 </details>
